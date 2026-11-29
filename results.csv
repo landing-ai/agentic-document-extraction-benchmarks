@@ -10,3 +10,5 @@ longarray-extract,long_array_extraction,full,micro_accuracy,0.9902,45,dpt-3-pro-
 pulsebench-tab,table_extraction,full,tlag_excl_missing,0.7863,1532,dpt-3-pro-20261111,,2026-11-24,benchmarks/pulsebench-tab/results/2026-11/
 pulsebench-tab,table_extraction,full,tlag_missing_as_zero,0.6619,1820,dpt-3-pro-20261111,,2026-11-24,benchmarks/pulsebench-tab/results/2026-11/
 pulsebench-tab,table_extraction,full,coverage,0.8418,1820,dpt-3-pro-20261111,,2026-11-24,benchmarks/pulsebench-tab/results/2026-11/
+realdocbench,document_parsing_qa,full,field_accuracy,0.9073,3742,dpt-3-pro-20261111,gemini-3-flash-preview,2026-11-28,benchmarks/realdocbench/results/2026-11/
+realdocbench,document_parsing_qa,full,question_accuracy,0.8414,1356,dpt-3-pro-20261111,gemini-3-flash-preview,2026-11-28,benchmarks/realdocbench/results/2026-11/

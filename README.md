@@ -2,7 +2,7 @@
 
 **Reproducible results for LandingAI [Agentic Document Extraction (ADE)](https://landing.ai/agentic-document-extraction) on public document AI benchmarks published by others.**
 
-This repository reports how ADE performs on third-party benchmarks for AI document processing (also called intelligent document processing, or IDP). These benchmarks cover document question answering, structured field extraction, long-array extraction and table extraction. Every number here was produced by LandingAI using the code, configuration, and ADE version recorded alongside it. Each run is dated and kept, so you can see how results change over time.
+This repository reports how ADE performs on third-party benchmarks for AI document processing (also called intelligent document processing, or IDP). These benchmarks cover document question answering, structured field extraction, long-array extraction, table extraction and document parsing. Every number here was produced by LandingAI using the code, configuration, and ADE version recorded alongside it. Each run is dated and kept, so you can see how results change over time.
 
 > **Scope:** This is a single-vendor results repository, not an independent leaderboard. Where we show other systems' scores, they come from the benchmark authors' published leaderboard or paper, with a source link and retrieval date. We did not run those systems ourselves.
 
@@ -14,6 +14,7 @@ This repository reports how ADE performs on third-party benchmarks for AI docume
 | [ExtractBench](benchmarks/extractbench/) (LlamaIndex) | Schema-guided extraction | Value F1 | **94.11** (word grounding F1 66.14) | DPT-3 Pro + extract-20261111 | 2026-11-20 | [README](benchmarks/extractbench/README.md) |
 | [LongArray-Extract](benchmarks/longarray-extract/) (Extend) | Long-array extraction | Mean per-document accuracy | **99.04%** (45/45 completed) | DPT-3 Pro + extract-20261111 | 2026-11-23 | [README](benchmarks/longarray-extract/README.md) |
 | [PulseBench-Tab](benchmarks/pulsebench-tab/) (Pulse) | Table extraction | T-LAG, samples with a table | **78.6** (coverage 84.2%; 66.2 with missing as 0) | DPT-3 Pro (dpt-3-pro-20261111) | 2026-11-24 | [README](benchmarks/pulsebench-tab/README.md) |
+| [RealDocBench](benchmarks/realdocbench/) (Extend) | Document parsing (QA over parser output) | Field-level accuracy | **90.7%** (84.1% per question) | DPT-3 Pro (dpt-3-pro-20261111) | 2026-11-28 | [README](benchmarks/realdocbench/README.md) |
 
 The machine-readable version of this table is in [`results.csv`](results.csv). The full history of runs is in [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -45,7 +46,9 @@ See [`METHODOLOGY.md`](METHODOLOGY.md) for how runs are configured, which metric
     │   └── ...
     ├── longarray-extract/
     │   └── ...
-    └── pulsebench-tab/
+    ├── pulsebench-tab/
+    │   └── ...
+    └── realdocbench/
         └── ...
 ```
 
