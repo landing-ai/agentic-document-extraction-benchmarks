@@ -1,0 +1,76 @@
+{
+ "benchmark": "RealDocBench (QA track)",
+ "run_date": "2026-11-28",
+ "system": "LandingAI ADE Parse, model dpt-3-pro-20261111, Parse Jobs API, standard tier, default options",
+ "metric": "field-level accuracy (share of expected values answered correctly), as on Extend's leaderboard",
+ "documents": 581,
+ "questions": 1356,
+ "fields": 3742,
+ "field_accuracy": 0.9073,
+ "fields_correct": 3395,
+ "question_accuracy": 0.8414,
+ "questions_correct": 1141,
+ "by_industry": {
+  "financial_services": {
+   "dataset_domain": "finance",
+   "questions": 378,
+   "fields": 703,
+   "fields_correct": 620,
+   "field_accuracy": 0.8819,
+   "question_accuracy": 0.8175
+  },
+  "healthcare": {
+   "dataset_domain": "medical_healthcare",
+   "questions": 181,
+   "fields": 322,
+   "fields_correct": 278,
+   "field_accuracy": 0.8634,
+   "question_accuracy": 0.8177
+  },
+  "real_estate": {
+   "dataset_domain": "mortgage",
+   "questions": 478,
+   "fields": 1502,
+   "fields_correct": 1369,
+   "field_accuracy": 0.9115,
+   "question_accuracy": 0.8619
+  },
+  "logistics": {
+   "dataset_domain": "supply_chain",
+   "questions": 319,
+   "fields": 1215,
+   "fields_correct": 1128,
+   "field_accuracy": 0.9284,
+   "question_accuracy": 0.8527
+  }
+ },
+ "counting": {
+  "failed_pages": {
+   "documents": [
+    "mortgage_135",
+    "mortgage_136",
+    "mortgage_165",
+    "mortgage_202",
+    "mortgage_222",
+    "mortgage_34",
+    "mortgage_36"
+   ],
+   "questions": 13,
+   "fields": 49,
+   "fields_correct": 8,
+   "note": "ADE returned a failed page with no content for these 7 single-page documents (0 credits billed). Retried once on 2026-11-29 with the same result. Their questions are scored as the harness scores empty markdown and are counted."
+  },
+  "scorer_error": {
+   "question": "supply_chain_q227",
+   "fields": 12,
+   "note": "the scorer's answer was cut off at the harness's 8,192-token limit; counted as wrong. Extend's report command leaves errored questions out, which gives 91.0% field-level (3,395 of 3,730)."
+  }
+ },
+ "parse": {
+  "pages": 581,
+  "credits": 882.4,
+  "usd_list_price": 8.82,
+  "usd_per_page": 0.0152,
+  "median_latency_s": 17.2
+ }
+}

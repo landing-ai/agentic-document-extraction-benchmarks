@@ -1,0 +1,61 @@
+{
+ "benchmark": "RealDocBench",
+ "dataset": {
+  "repo": "Extend-AI/RealDoc-Bench (Hugging Face)",
+  "revision": "08dde9d20d844943fc328b161f9d332c7e8bdee4",
+  "documents": 581,
+  "questions": 1356,
+  "fields": 3742,
+  "license": "QA bank and answers CC BY 4.0; PDFs not covered by that license"
+ },
+ "harness": {
+  "repo": "extend-hq/realdoc-bench",
+  "commit": "9a352990ec675405c021d01eee27322e3ba726bc",
+  "commands": [
+   "realdoc-bench evaluate parse -p landingai_ade",
+   "realdoc-bench evaluate score -p landingai_ade"
+  ],
+  "local_changes": [
+   "parser adapter code/landingai_ade.py (registered as landingai_ade; credits priced at $0.01 list)",
+   "scorer: Gemini key sent in a request header (no change to the request body)",
+   "scorer: request routed through LandingAI's internal model gateway; same model, system prompt, temperature 0, 8,192 max tokens and JSON output; thinking level set to high (Gemini 3's default; Extend's request sets none); an answer cut off at the token limit is recorded as an error"
+  ],
+  "score_py_sha256_upstream": "337d432e52177892bcd03e1cadbdd8283b6f39e31646b2fa18a171db73f05ffb",
+  "scorer_patch": "code/score_route.patch (applies to commit 9a35299; the internal gateway URL is replaced with a placeholder)"
+ },
+ "scorer_model": "gemini-3-flash-preview",
+ "system": {
+  "api": "ADE v2 Parse Jobs (create, then poll until completed)",
+  "model": "dpt-3-pro-20261111",
+  "service_tier": "standard",
+  "options": "defaults",
+  "endpoint": "https://api.ade.landing.ai (production)",
+  "client": "landingai-ade Python SDK 1.18.1"
+ },
+ "procedure": {
+  "prediction": "the job's markdown, unchanged (each prediction file ends with the job id comment ADE adds, replaced here with a placeholder)",
+  "retries": "none in the run; the 7 documents with a failed page were retried once on 2026-11-29 with the same result, and the run's scores are unchanged",
+  "tuning": "none; one pass of all 581 documents"
+ },
+ "environment": {
+  "python": "3.13.7",
+  "httpx": "0.28.1"
+ },
+ "started_at": "2026-11-29T02:44:30Z",
+ "parse_finished_at": "2026-11-29T03:16:32Z",
+ "finished_at": "2026-11-29T03:35:19Z",
+ "outcome": {
+  "documents": 581,
+  "documents_with_failed_page": 7,
+  "api_errors": 0,
+  "scorer_errors": 1,
+  "credits": 882.4
+ },
+ "code_sha256": {
+  "landingai_ade.py": "8f8328f579cb0e2039d32fc1c375039b43ecd9a052e61f14f31349b831ae3397",
+  "score_route.patch": "03c801a30978da113c4132796a6477af2a5281a7eb92ad6e13d6f2090cbf6b81"
+ },
+ "published_files": {
+  "raw_responses": "complete job response per document, job and organization ids replaced with placeholders"
+ }
+}

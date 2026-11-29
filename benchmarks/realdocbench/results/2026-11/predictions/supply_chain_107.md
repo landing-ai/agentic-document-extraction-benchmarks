@@ -1,0 +1,136 @@
+# **Vehicle Inspection Form**
+
+- **Inventory ID**: INV-2025-08842
+- **Asset Number**: AST-44719
+- **Fair Market Value**: $ 8,450.00
+
+**Short Description**:
+- **Year**: 2017
+- **Make**: Ford
+- **Model**: F-150 XLT SuperCab
+
+- **VIN**: 1FTEX1EP7HKD92341
+- **Title Restriction**:
+  - [ ] Y
+  - [x] N
+- **Odometer**: 087,432
+  - [x] Miles
+  - [ ] Kilometers
+- **Odometer Accurate**:
+  - [x] Y
+  - [ ] N: [blank]
+
+**Long Description:**
+
+- **This Vehicle**:
+  - [x] Starts
+  - [ ] Starts with a Boost &
+  - [x] Runs/Driveable
+  - [ ] Engine Runs
+  - [ ] Does Not Run
+  - [ ] For Parts Only
+- **Engine- Type**: 6, V
+  - [x] Gas
+  - [ ] Diesel Engine
+  - [ ] Propane/Natural Gas
+  - [ ] Gas/Electric Hybrid
+- **Engine Condition**:
+  - [x] Runs
+  - [ ] Needs repair
+  - [ ] is in unknown condition
+- **Repairs needed**: Minor oil leak at valve cover; replace rear brake pads
+- **This vehicle was maintained every**: 5,000
+  - [ ] Days
+  - [ ] Hours
+  - [x] Miles
+- **Date Removed From Service**: 03/14/2025
+- **Maintenance Records**:
+  - [x] Available
+  - [ ] Not Available For Inspection
+- **Transmission**:
+  - [x] Automatic
+  - [ ] Manual
+- **6 Speed**
+- **Condition**:
+  - [x] Operable
+  - [ ] Needs repair
+  - [ ] Is Unknown Condition
+- **Repairs Needed**: [blank]
+- **Drivetrain**:
+  - [ ] 2 Wheel Drive
+  - [x] 4 Wheel Drive
+- **Condition**: Good
+
+- **Exterior**:
+- **Color**: Oxford White
+- **Windows**:
+  - [x] No Cracked Glass
+  - [ ] Cracked
+- **Minor**:
+  - [x] Dents
+  - [x] Scratches
+  - [ ] Dings
+- **Tire Condition**: Good, even wear
+- **Tread**: 6/32
+- **#Flat**: 0
+- **Hubcaps #**: 4
+- **Major Damage to**: None
+- **Additional Damage**: Light scuffs on rear bumper
+- **Decals**:
+  - [ ] None
+  - [ ] Have Been Sprayed
+  - [x] Have been Removed &
+  - [x] Impressions Remain
+  - [ ] No Impressions
+- **Emergency equip**:
+  - [ ] None
+  - [x] Has been removed &
+  - [ ] There are holes in the exterior
+  - [x] There are no holes
+- **Interior**:
+- **Color**: Medium Earth Gray
+- **Cloth**:
+  - [x] Cloth
+  - [ ] Vinyl
+  - [ ] Leather
+- **Damage to Seats**: Small tear on driver-side bolster
+- **Damage to Dash/Floor**: None
+- **Radio**:
+  - [x] Stock
+  - [ ] Brand & Model: [blank]
+  - [ ] AM
+  - [ ] AM/FM
+  - [ ] AM/FM Cassette
+  - [x] AM/FM CD
+- **AC (Condition)**:
+  - [ ] AC (Condition: Cold
+  - [x] Cold
+  - [ ] Unknown)
+  - [ ] No AC
+- **Air Bags**:
+  - [ ] Driver's Side
+  - [x] Dual
+- [x] Cruise Control
+- [x] Tilt Steering
+- [x] Remote Mirrors
+- [x] Climate Control
+- **Power**:
+  - [x] Steering
+  - [x] Windows
+  - [x] Door Locks
+  - [x] Seats
+- **Additional Equipment**: Tonneau cover, tow hitch receiver
+- **Manufacturer**: Ford Motor Co.
+- **Model**: Class IV
+- **Serial #**: FX-2017-099821
+- [x] Tool Box
+- [ ] Light Bar
+- [ ] Ladder Rack
+- **Utility Body: Brand**: [blank]
+- **Hitch: Type**: Class IV 2"
+
+- **Location of Asset**: City Fleet Yard - 1820 Industrial Blvd, Akron, OH 44310
+- **For more information contact**: Sgt. Marcus Lin, (330) 555-0148, mlin@akronfleet.gov
+- **Reminder**: Do not close items on or surrounding a Holiday, on Friday nights, or Weekends. Stagger closing times by 10 minutes.
+
+<!-- doc_id=parse-xxxxxxxxxxxxxxxxxxxxxxxxxx -->
