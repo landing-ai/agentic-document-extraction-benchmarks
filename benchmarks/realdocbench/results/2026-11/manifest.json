@@ -20,7 +20,8 @@
    "scorer: Gemini key sent in a request header (no change to the request body)",
    "scorer: request routed through LandingAI's internal model gateway; same model, system prompt, temperature 0, 8,192 max tokens and JSON output; thinking level set to high (Gemini 3's default; Extend's request sets none); an answer cut off at the token limit is recorded as an error"
   ],
-  "score_py_sha256_upstream": "337d432e52177892bcd03e1cadbdd8283b6f39e31646b2fa18a171db73f05ffb"
+  "score_py_sha256_upstream": "337d432e52177892bcd03e1cadbdd8283b6f39e31646b2fa18a171db73f05ffb",
+  "scorer_patch": "code/score_route.patch (applies to commit 9a35299; the internal gateway URL is replaced with a placeholder)"
  },
  "scorer_model": "gemini-3-flash-preview",
  "system": {
@@ -51,7 +52,8 @@
   "credits": 882.4
  },
  "code_sha256": {
-  "landingai_ade.py": "8f8328f579cb0e2039d32fc1c375039b43ecd9a052e61f14f31349b831ae3397"
+  "landingai_ade.py": "8f8328f579cb0e2039d32fc1c375039b43ecd9a052e61f14f31349b831ae3397",
+  "score_route.patch": "03c801a30978da113c4132796a6477af2a5281a7eb92ad6e13d6f2090cbf6b81"
  },
  "published_files": {
   "raw_responses": "complete job response per document, job and organization ids replaced with placeholders"
