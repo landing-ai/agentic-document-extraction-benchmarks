@@ -1,0 +1,109 @@
+**LINE INFORMATION**
+
+- **28. LINE 1 HTS CODE**:
+  - #1: 9022.21.0000
+  - #2: [blank]
+- **28A. Country of Mining**: Disclaimed
+  - [x] Disclaimed
+- **28B. Country of Harvest**: Disclaimed
+- **28C. Vessel Flag**: China (CN)
+- **28D. Vessel Name**: M/V Ever Globe
+- **28E. Vessel International Maritime Organization (IMO) Number**: 9789327
+- **28F. Method of Harvest**: Disclaimed
+- **29. HTS / COMMERCIAL / DESCRIPTION**:
+  - HTS: Dental intraoral X-ray sensor system, Model IO-Sense Pro Size 1; HTS 9022.21.0000; Commercial Invoice INV-LMK-2026-0511
+  - Commercial/Invoice: [blank]
+- **30. LINE ITEM QUANTITY**: 140 EA
+- **31. FTZ FILING DATE**: N/A
+- **32. VALUE**:
+  - #1: $42,200.00
+  - #2: [blank]
+- **33. COUNTRY OF ORIGIN**: CN
+- **34. ZONE STATUS**:
+  - [ ] P
+  - [x] N
+- **35. LINE PARTY TYPE**:
+  - [x] Manufacturer
+  - [ ] Consignee
+  - [ ] Buying Party
+  - [ ] Selling Party
+- **36. LINE NAME (Last, First, Middle Initial) AND ADDRESS**:
+  - Name: Shenzhen Lumitek Optoelectronics Co., Ltd.
+  - Street Address: Building 4, No.18 Keji South Road
+  - City: Shenzhen
+  - State: GD
+  - Zip Code: 518057
+- **37. LINE ID NUMBER (if applicable)**:
+  - [ ] IRS
+  - [ ] SSN
+  - [x] CBP Assigned
+  - - SHLUM 518057
+
+- **28. LINE 1 HTS CODE**: [blank]
+- **#1**: 9022.21.0000
+- **#2**: [blank]
+- **28A. Country of Mining**: Disclaimed
+  - [x] Disclaimed
+- **28B. Country of Harvest**: Disclaimed
+- **28C. Vessel Flag**: China (CN)
+- **28D. Vessel Name**: M/V Ever Globe
+- **28E. Vessel International Maritime Organization (IMO) Number**: 9789327
+- **28F. Method of Harvest**: Disclaimed
+- **29. HTS / COMMERCIAL / DESCRIPTION**: Dental intraoral X-ray sensor system, Model IO-Sense Pro Size 2; HTS 9022.21.0000; Commercial Invoice INV-LMK-2026-0511
+- **30. LINE ITEM QUANTITY**: 100 EA
+- **31. FTZ FILING DATE**: N/A
+- **32. VALUE**: #1 $30,218.00 #2 [blank]
+- **33. COUNTRY OF ORIGIN**: CN
+- **34. ZONE STATUS**:
+  - [ ] P
+  - [x] N
+- **35. LINE PARTY TYPE**:
+  - [x] Manufacturer
+  - [ ] Consignee
+  - [ ] Buying Party
+  - [ ] Selling Party
+- **36. LINE NAME (Last, First, Middle Initial) AND ADDRESS**: Name: Shenzhen Lumitek Optoelectronics Co., Ltd.<br>Street Address: Building 4, No. 18 Keji South Road<br>City: Shenzhen State: GD Zip Code: 518057
+- **37. LINE ID NUMBER (if applicable)**:
+  - [ ] IRS
+  - [ ] SSN
+  - [x] CBP Assigned - SHLUM518057
+
+- **28. LINE 1 HTS CODE**: [blank]
+- **#1**: [blank]
+- **#2**: [blank]
+- **28A. Country of Mining**: [blank]
+- [ ] Disclaimed
+- **28B. Country of Harvest**: [blank]
+- **28C. Vessel Flag**: [blank]
+- **28D. Vessel Name**: [blank]
+- **28E. Vessel International Maritime Organization (IMO) Number**: [blank]
+- **28F. Method of Harvest**: [blank]
+- **29. HTS / COMMERCIAL / DESCRIPTION**: HTS<br>Commercial/Invoice
+- **30. LINE ITEM QUANTITY**: [blank]
+- **31. FTZ FILING DATE**: [blank]
+- **32. VALUE**: #1 [blank] #2 [blank]
+- **33. COUNTRY OF ORIGIN**: [blank]
+- **34. ZONE STATUS**:
+  - [ ] P
+  - [ ] N
+- **35. LINE PARTY TYPE**:
+  - [ ] Manufacturer
+  - [ ] Consignee
+  - [ ] Buying Party
+  - [ ] Selling Party
+- **36. LINE NAME (Last, First, Middle Initial) AND ADDRESS**:
+  - **Name**: [blank]
+  - **Street Address**: [blank]
+  - **City**: [blank]
+  - **State**: [blank]
+  - **Zip Code**: [blank]
+- **37. LINE ID NUMBER (if applicable)**:
+  - [ ] IRS
+  - [ ] SSN
+  - [ ] CBP Assigned
+
+CBP Form 3461 (01/25)
+
+Page 2 of 8
+
+<!-- doc_id=parse-xxxxxxxxxxxxxxxxxxxxxxxxxx -->
